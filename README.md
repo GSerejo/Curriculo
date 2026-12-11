@@ -5,7 +5,7 @@
 ### Transformando problemas em soluções — uma automação, uma API e uma interface por vez.
 
 <p>
-  <a href="https://gserejo.github.io/Curriculo/index.html">
+  <a href="https://gserejo.com.br/curriculo/">
     <img src="https://img.shields.io/badge/🚀_Abrir_portfólio-38bdf8?style=for-the-badge&logoColor=white" alt="Abrir portfólio">
   </a>
   <a href="https://github.com/GSerejo">
@@ -76,7 +76,7 @@ cd Curriculo
 
 Ou acesse diretamente:
 
-**[🌐 gserejo.github.io/Curriculo](https://gserejo.github.io/Curriculo/index.html)**
+**[🌐 gserejo.com.br/curriculo](https://gserejo.com.br/curriculo/)**
 
 ## 📬 Vamos conversar?
 

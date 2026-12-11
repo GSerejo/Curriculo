@@ -596,6 +596,11 @@ body {
   --btn-border: rgba(96, 165, 250, 0.5);
 }
 
+.btn-social.website {
+  --btn-tint: rgba(234, 88, 12, 0.42);
+  --btn-border: rgba(251, 146, 60, 0.55);
+}
+
 .btn-social.resume-download {
   --btn-tint: rgba(22, 163, 74, 0.45);
   --btn-border: rgba(74, 222, 128, 0.55);
